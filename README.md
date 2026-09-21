@@ -27,7 +27,8 @@ Busco oportunidades para aplicar meus conhecimentos em **Python, bancos de dados
 
 ## Formação e Cursos
 
-- **UFMA** – Ciência e Tecnologia (Engenharia de Computação) – cursando  
+- **UFMA** – Engenharia da computação  – cursando
+- **UFMA** – Ciência e Tecnologia  – 2022- 2026  
 - **Alura** – Cursos de desenvolvimento e tecnologia  
 - **Dio.me** – Cursos complementares de desenvolvimento de software  
 - **Dev Aprender** – Aulas práticas com o professor Jhonatan  
