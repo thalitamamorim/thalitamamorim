@@ -8,9 +8,19 @@ Sou bacharel em **Ciência e Tecnologia pela Universidade Federal do Maranhão (
 
 ## Tecnologias
 
-- **Linguagens:** Python, Java e SQL
-- **Back-end e dados:** FastAPI, SQLAlchemy, SQLite e Supabase
-- **Aplicações e ferramentas:** Streamlit, Flet, Pandas, Git e GitHub
+**Linguagens**
+  
+![Python, Java, JavaScript e SQL](https://skillicons.dev/icons?i=python,java,javascript)
+
+**Back-end e banco de dados**
+  
+![Node.js, FastAPI, PostgreSQL, SQLite e Supabase](https://skillicons.dev/icons?i=nodejs,fastapi,postgres,sqlite,supabase)
+
+**Ferramentas**
+  
+![Git, GitHub e VS Code](https://skillicons.dev/icons?i=git,github,vscode)
+
+*Também utilizo Streamlit, Flet, Pandas e SQLAlchemy em projetos.*
 
 ## Projetos
 
@@ -37,6 +47,7 @@ Sou bacharel em **Ciência e Tecnologia pela Universidade Federal do Maranhão (
 
 ## Contato
 
-- [LinkedIn](https://www.linkedin.com/in/thalita-amorim-a10b042a9)
-- [E-mail](mailto:thalita.muniz.amorim@gmail.com)
-- **Portfólio:** em atualização
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/thalita-amorim-a10b042a9)
+[![E-mail](https://img.shields.io/badge/E--mail-Contato-788765?style=flat&logo=gmail&logoColor=white)](mailto:thalita.muniz.amorim@gmail.com)
+
+**Portfólio:** em atualização
