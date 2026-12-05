@@ -4,7 +4,7 @@
 
 Gosto de transformar problemas em soluções funcionais, trabalhando com lógica de negócio, desenvolvimento de sistemas e organização de dados.
 
-Sou bacharel em **Ciência e Tecnologia pela Universidade Federal do Maranhão (UFMA)** e atualmente curso **Ciência da Computação** na mesma instituição.
+Sou bacharel em **Ciência e Tecnologia pela Universidade Federal do Maranhão (UFMA)** e atualmente curso **Engenharia da Computação** na mesma instituição.
 
 ## Tecnologias
 
@@ -37,7 +37,7 @@ Sou bacharel em **Ciência e Tecnologia pela Universidade Federal do Maranhão (
 
 ## Formação
 
-- **Ciência da Computação** — UFMA | Em andamento
+- **Engenharia da Computação** — UFMA | Em andamento
 - **Bacharelado Interdisciplinar em Ciência e Tecnologia** — UFMA | Concluído em 2026
 
 ## Cursos complementares
