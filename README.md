@@ -10,7 +10,7 @@ Sou bacharel em **Ciência e Tecnologia pela Universidade Federal do Maranhão (
 
 **Linguagens**
   
-![Python, Java, JavaScript e SQL](https://skillicons.dev/icons?i=python,java,javascript)
+![Python, Java e JavaScript](https://skillicons.dev/icons?i=python,java,javascript)
 
 **Back-end e banco de dados**
   
@@ -18,7 +18,7 @@ Sou bacharel em **Ciência e Tecnologia pela Universidade Federal do Maranhão (
 
 **Ferramentas**
   
-![Git, GitHub e VS Code](https://skillicons.dev/icons?i=git,github,vscode)
+![Git, GitHub, IntelliJ IDEA e VS Code](https://skillicons.dev/icons?i=git,github,idea,vscode)
 
 *Também utilizo Streamlit, Flet, Pandas e SQLAlchemy em projetos.*
 
