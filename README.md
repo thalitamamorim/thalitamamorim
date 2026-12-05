@@ -1,82 +1,66 @@
 # Thalita Amorim
 
-Estudante de **Ciência e Tecnologia** na **UFMA**, com foco em **Engenharia de Computação** e apaixonada por desenvolvimento de software.  
-Busco oportunidades para aplicar meus conhecimentos em **Python, bancos de dados e desenvolvimento full stack**, aprendendo e contribuindo com projetos de impacto.
+**Desenvolvedora de Software | Foco em Back-end**
+
+Transformo ideias e problemas em soluções funcionais. Tenho interesse na construção de sistemas, na lógica de negócio e na organização de dados, buscando desenvolver aplicações úteis, consistentes e bem estruturadas.
+
+Atualmente curso **Ciência da Computação na Universidade Federal do Maranhão (UFMA)**. Sou formada em **Bacharelado Interdisciplinar em Ciência e Tecnologia pela UFMA**, desde agosto de 2026.
 
 ---
 
-## Sobre mim
+## Sobre
 
-- Curiosa, motivada e sempre em busca de novos desafios em tecnologia.  
-- Experiência em resolução de problemas, debugging e lógica de programação.  
-- Sobrevivendo ao combo: bugs + deadlines + sono + café ☕  
+Minha experiência prática vem da construção de projetos próprios e da colaboração em equipes de desenvolvimento. Nesses projetos, venho trabalhando com desenvolvimento de aplicações, persistência e tratamento de dados, funcionalidades administrativas e organização de código.
 
----
+Tenho direcionado meus estudos ao **Back-end**, mantendo o interesse em compreender o funcionamento completo das aplicações e em colaborar para soluções que atendam necessidades reais.
 
-## Tecnologias e Ferramentas
+## Tecnologias e ferramentas
 
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Git](https://img.shields.io/badge/Git-E44C30?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white)
+**Linguagens**
+- Python
+- Java
+- SQL
 
----
+**Back-end e dados**
+- FastAPI
+- SQLAlchemy
+- SQLite
+- Supabase
 
-## Formação e Cursos
+**Aplicações e ferramentas**
+- Streamlit
+- Flet
+- Pandas
+- Git e GitHub
 
-- **UFMA** – Engenharia da computação  – cursando
-- **UFMA** – Ciência e Tecnologia  – 2022- 2026  
-- **Alura** – Cursos de desenvolvimento e tecnologia  
-- **Dio.me** – Cursos complementares de desenvolvimento de software  
-- **Dev Aprender** – Aulas práticas com o professor Jhonatan  
+> Tecnologias listadas refletem ferramentas utilizadas em projetos e estudos; meu aprendizado continua em evolução.
 
----
-
-## Projetos em Destaque
+## Projetos em destaque
 
 ### [Sistema CIS](https://github.com/thalitamamorim/Sistema-CIS)
+Sistema de gestão financeira e operacional para eventos, com módulos de caixa, fornecedores, contas a pagar e acompanhamento administrativo. O repositório também contém uma versão demonstrativa independente, preparada para apresentar o funcionamento do sistema com dados fictícios.
 
-Sistema completo de gestão financeira e operacional para eventos, com controle de caixa, estoque, fornecedores e relatórios administrativos em tempo real.
-
-**Funcionalidades principais:**
-
-- **Gestão Financeira:** Controle de Caixa Multi-usuário, pagamentos múltiplos (Dinheiro, PIX, Maquineta), relatórios diários e mensais.  
-- **Gestão de Estoque:** Entrada/saída de produtos, alertas de estoque baixo e vencimento.  
-- **Gestão de Fornecedores:** Cadastro de fornecedores, histórico de compras, relatórios de desempenho.  
-
-**Tecnologias utilizadas:** Python, Streamlit, Supabase, SQLite, Git
-
----
+**Tecnologias:** Python, Streamlit, Supabase.
 
 ### [Caza](https://github.com/thalitamamorim/Caza)
+Aplicação de apoio ao controle diário de recebimentos, despesas, produção e insumos, com consultas e relatórios para acompanhamento da operação.
 
-Aplicativo para gestão de recebimentos, produção e gastos, desenvolvido para otimizar o controle financeiro e operacional de pequenas empresas.
+**Tecnologias:** Python, Pandas, SQLite, FPDF.
 
-**Funcionalidades principais:**
+## Colaborações
 
-- **Gestão Financeira:** Controle de recebimentos e despesas, relatórios diários e mensais.  
-- **Gestão de Produção:** Acompanhamento da produção diária, controle de estoque de matérias-primas.  
-- **Gestão de Gastos:** Registro e análise de gastos operacionais por categoria.  
+Também contribuo com projetos desenvolvidos em equipe, participando de implementações e melhorias em funcionalidades.
 
-**Tecnologias utilizadas:** Python, Streamlit, Supabase, SQLite, Git
+- **[G-Estoque](https://github.com/Eduardo-exe/Gerenciamento-de-estoque-de-microempresas---PDS):** contribuições em funcionalidades administrativas, gerenciamento de usuários e permissões, além de interfaces de autenticação e navegação.
+- **[Sistema Escolar](https://github.com/RhuanYuri/p3-paradigmas-escola):** contribuições em telas e fluxos de navegação para o gerenciamento de informações escolares, utilizando Java e Swing.
 
----
+## Formação
 
-## Estatísticas no GitHub
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=thalitamamorim&show_icons=true&theme=radical&include_all_commits=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thalitamamorim&layout=compact&langs_count=7&theme=radical" />
-</div>
-
----
+- **Ciência da Computação** — Universidade Federal do Maranhão (UFMA) | Em andamento
+- **Bacharelado Interdisciplinar em Ciência e Tecnologia** — Universidade Federal do Maranhão (UFMA) | Concluído em agosto de 2026
 
 ## Contato
 
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thalita-amorim-a10b042a9/)
-[![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:thalita.muniz.amorim@gmail.com)
-[![Perfil DIO](https://img.shields.io/badge/-Meu%20Perfil%20na%20DIO-000000?style=for-the-badge&logo=gitbook&logoColor=white)](https://www.dio.me/users/thalitam_amorim)
-
+- **LinkedIn:** [linkedin.com/in/thalita-amorim-a10b042a9](https://www.linkedin.com/in/thalita-amorim-a10b042a9)
+- **E-mail:** [thalita.muniz.amorim@gmail.com](mailto:thalita.muniz.amorim@gmail.com)
+- **Portfólio:** em atualização
