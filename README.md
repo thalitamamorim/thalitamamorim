@@ -4,6 +4,8 @@
 
 Gosto de transformar problemas em soluções funcionais, trabalhando com lógica de negócio, desenvolvimento de sistemas e organização de dados.
 
+🌐 **Portfólio:** [Acesse meu portfólio](https://portfolio-thalita-iota.vercel.app)
+
 Sou bacharel em **Ciência e Tecnologia pela Universidade Federal do Maranhão (UFMA)** e atualmente curso **Engenharia da Computação** na mesma instituição.
 
 ## Tecnologias
@@ -50,4 +52,3 @@ Sou bacharel em **Ciência e Tecnologia pela Universidade Federal do Maranhão (
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/thalita-amorim-a10b042a9)
 [![E-mail](https://img.shields.io/badge/E--mail-Contato-788765?style=flat&logo=gmail&logoColor=white)](mailto:thalita.muniz.amorim@gmail.com)
 
-**Portfólio:** em atualização
